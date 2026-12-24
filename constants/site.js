@@ -5,7 +5,11 @@
 export const site = {
   name: "Gent Consulting Engineers",
   shortName: "GCE",
-  url: "https://gceafrica.co.ke",
+  // The address the site is actually served from. Search engines and link
+  // previews are pointed here, so it must be a working address. Change it to
+  // the custom domain (and the same address in index.html and
+  // public/robots.txt) once that domain is live.
+  url: "https://gent-consulting-engineers.vercel.app",
   email: "gentconsult@gmail.com",
   phone: "+254 718 484 254",
   phoneHref: "tel:+254718484254",

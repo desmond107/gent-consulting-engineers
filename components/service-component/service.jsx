@@ -133,7 +133,7 @@ const ServicePage = ({ service }) => {
             <div className="relative">
               <h3 className="text-2xl font-bold">Discuss your project</h3>
               <p className="text-white/70 mt-2">
-                Speak to an engineer about {service.title.toLowerCase()}.
+                Speak to an engineer about {service.title.toLowerCase().replace(/\(([a-z]+)\)/g, (m) => m.toUpperCase())}.
               </p>
             </div>
             <div className="relative flex flex-col gap-3 text-white/85">

@@ -1,6 +1,6 @@
 import Logo from "../brand/logo";
 import { Button, Input, Textarea, useToast } from "@chakra-ui/react";
-import React, { useState } from "react";
+import { useState } from "react";
 import {
   FaFacebookF,
   FaInstagram,
@@ -63,7 +63,7 @@ const Footer = () => {
     setFormData({ ...formData, [name]: value });
   };
 
-  const handleSubmit = (e) => {
+  const handleSubmit = () => {
     const errors = validateForm(formData);
 
     if (errors === false) {

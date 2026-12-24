@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import {
   FaCheckCircle,
   FaEnvelope,
@@ -67,7 +67,7 @@ const ContactPage = () => {
     setFormData({ ...formData, [name]: value });
   };
 
-  const handleSubmit = (e) => {
+  const handleSubmit = () => {
     const errors = validateForm(formData);
 
     if (errors === false) {

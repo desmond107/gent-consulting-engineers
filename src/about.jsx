@@ -1,4 +1,3 @@
-import { useEffect } from "react";
 import AboutPage from "../components/about-page-componenets/about";
 
 const About = () => {

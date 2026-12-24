@@ -1,4 +1,3 @@
-import React from "react";
 
 const PartnerBrandCard = ({ title, src, alt }) => {
   return (

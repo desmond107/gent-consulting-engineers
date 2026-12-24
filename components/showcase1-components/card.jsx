@@ -1,4 +1,4 @@
-const Card = ({ src, href, title }) => {
+const Card = ({ src, title }) => {
   return (
     <div className="relative w-fit">
       <div className="z-40 w-full h-full top-4 opacity-0 hover:opacity-100 transition-all duration-500 right-4 absolute pt-72 pl-10 bg-brand-500">

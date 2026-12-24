@@ -1,4 +1,3 @@
-import { useEffect } from "react";
 import ContactPage from "../components/contact-page-component/contact-page";
 
 const Contact = () => {

@@ -1,5 +1,4 @@
 import { motion } from "framer-motion";
-import React from "react";
 import { FaArrowRight } from "react-icons/fa";
 import { Link } from "react-router-dom";
 import { animationVariants } from "../../constants/animationVariants";

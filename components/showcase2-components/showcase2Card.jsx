@@ -1,4 +1,3 @@
-import React from "react";
 import { Link } from "react-router-dom";
 import { scrollToTop } from "../../constants/scrollToTop";
 import { motion } from "framer-motion";

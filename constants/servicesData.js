@@ -137,6 +137,23 @@ export const servicesData = [
       "Site inspections for contract and regulatory compliance",
     ],
   },
+  {
+    id: 9,
+    image: "/about-page-images/what-we-do.jpg",
+    title: "Building Information Modeling (BIM)",
+    icon: "/service-media/icons/product-design-icon.png",
+    shortDescription:
+      "BIM models developed to the right Level of Development (LOD) for each project stage, from concept to as-built.",
+    heading: "Models with the right detail at every stage",
+    mainDescription:
+      "Level of Development (LOD) defines how much detail and accuracy a BIM model should have at each stage of a project. Gent develops models in line with the six main levels, from LOD 100 conceptual design through to the LOD 500 as-built model, which helps improve project planning, save time and cost, and maintain better communication between project teams.",
+    includes: [
+      "LOD 100–200: conceptual and schematic models",
+      "LOD 300: detailed design with accurate dimensions and materials",
+      "LOD 350–400: construction details, connections and construction-level models",
+      "LOD 500: final as-built model",
+    ],
+  },
 ];
 
 // Further disciplines offered alongside the core services above.

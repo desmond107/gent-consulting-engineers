@@ -1,4 +1,3 @@
-import React from "react";
 import Button from "../buttons-component/solidbutton";
 import { Link } from "react-router-dom";
 import {
@@ -282,7 +281,7 @@ const AboutPage = () => {
                 <PartnerBrandCard
                   title={e.title}
                   src={`/partner-brands/${e.src}.png`}
-                  alt={e.src}
+                  alt={e.name}
                   key={i}
                 />
               );

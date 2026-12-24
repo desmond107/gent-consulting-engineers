@@ -11,5 +11,7 @@ module.exports = {
   plugins: ['react-refresh'],
   rules: {
     'react-refresh/only-export-components': 'warn',
+    // This project doesn't use PropTypes; component props are documented inline.
+    'react/prop-types': 'off',
   },
 }

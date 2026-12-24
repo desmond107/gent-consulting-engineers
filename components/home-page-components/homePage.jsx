@@ -28,7 +28,7 @@ import "./homePage.css";
 import { Link } from "react-router-dom";
 import { scrollToTop } from "../../constants/scrollToTop";
 import { partnerBrands } from "../../constants/partnerBrands";
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useCallback, useRef, useState } from "react";
 import HeroVideo from "./heroVideo";
 
 const stats = [
@@ -397,7 +397,7 @@ const HomePage = () => {
           transition={{ staggerChildren: 0.06 }}
           className="grid grid-cols-4 max-lg:grid-cols-2 max-sm:grid-cols-1 gap-5 mt-14"
         >
-          {servicesData.map((s) => (
+          {servicesData.slice(0, 8).map((s) => (
             <motion.div key={s.id} variants={animationVariants.fadeUp}>
               <Link
                 onClick={scrollToTop}
@@ -647,7 +647,7 @@ const HomePage = () => {
                 <PartnerBrandCard
                   title={e.title}
                   src={`/partner-brands/${e.src}.png`}
-                  alt={e.src}
+                  alt={e.name}
                   key={i}
                 />
               );

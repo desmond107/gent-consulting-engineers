@@ -1,4 +1,3 @@
-import { useEffect } from "react";
 import ServicesComponent from "../components/services-page-components/services";
 
 const Services = () => {
