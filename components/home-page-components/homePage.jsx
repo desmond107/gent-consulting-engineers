@@ -16,6 +16,7 @@ import Carousel from "./carousel";
 import ReviewCard from "./reviewCard";
 import PartnerBrandCard from "./partnerBrandCard";
 import Process from "./process";
+import BimLod from "./bimLod";
 import Testimonials from "./testimonials";
 import Credentials from "./credentials";
 import { site } from "../../constants/site";
@@ -124,7 +125,7 @@ const HomePage = () => {
             variants={animationVariants.fadeUp}
             className="eyebrow max-lg:before:hidden text-white before:bg-white"
           >
-            Civil · Structural · Construction
+            Civil · Structural · Construction · BIM
           </motion.span>
           <motion.h1
             variants={animationVariants.fadeUp}
@@ -141,7 +142,9 @@ const HomePage = () => {
             className="text-xl max-sm:text-lg text-white max-w-xl leading-relaxed font-medium"
           >
             Leading civil, structural and construction engineering and
-            management consultants in Kenya &amp; East Africa.
+            management consultants in Kenya &amp; East Africa, delivering
+            Building Information Modeling (BIM) to the right Level of
+            Development, from LOD 100 concept to LOD 500 as-built.
           </motion.p>
           <motion.div
             variants={animationVariants.fadeUp}
@@ -168,6 +171,12 @@ const HomePage = () => {
                 variant="light"
               />
             </Link>
+            <a
+              href="#bim"
+              className="inline-flex items-center gap-2 px-2 py-3.5 font-semibold text-white underline underline-offset-4 decoration-white/50 hover:decoration-white"
+            >
+              BIM &amp; LOD compliance <FaArrowRight className="text-sm" />
+            </a>
           </motion.div>
 
           {/* clip indicator */}
@@ -420,6 +429,8 @@ const HomePage = () => {
       </section>
 
       <Process />
+
+      <BimLod />
 
       {/* mission, vision & values section */}
       <section className="relative bg-ink text-white overflow-hidden">

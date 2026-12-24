@@ -49,7 +49,7 @@ const staticRoutes = {
   "/": {
     title: `${BRAND} | Civil & Structural Engineers in Nairobi, Kenya`,
     description:
-      "Civil, structural and construction engineering and management consultants in Nairobi. Design, project management and site supervision across Kenya and East Africa.",
+      "Civil, structural and construction engineering and management consultants in Nairobi. Design, BIM to LOD 100–500, project management and site supervision across Kenya and East Africa.",
     jsonLd: [
       org,
       {

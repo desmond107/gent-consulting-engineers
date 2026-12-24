@@ -115,7 +115,7 @@ const NavBar = ({ navBar2, showCase1Page }) => {
           <ul
             className={`${
               solid ? "text-fg" : "text-white/90"
-            } text-[15px] font-medium flex max-lg:hidden items-center gap-9`}
+            } text-[15px] font-medium flex max-lg:hidden items-center gap-9 max-xl:gap-6 whitespace-nowrap`}
           >
             <li>
               <NavLink onClick={scrollToTop} className={linkClass} to="/" end>
@@ -179,6 +179,14 @@ const NavBar = ({ navBar2, showCase1Page }) => {
                   ))}
                 </ul>
               </div>
+            </li>
+            <li>
+              <Link
+                className={linkClass({ isActive: false })}
+                to="/#bim"
+              >
+                BIM &amp; LOD Compliance
+              </Link>
             </li>
             <li>
               <NavLink onClick={scrollToTop} className={linkClass} to="/about">
@@ -310,6 +318,15 @@ const NavBar = ({ navBar2, showCase1Page }) => {
                 ))}
               </ul>
             </div>
+          </li>
+          <li>
+            <Link
+              onClick={hideNav}
+              to="/#bim"
+              className="block py-3 border-b border-line/5 transition-colors hover:text-brand-600"
+            >
+              BIM &amp; LOD Compliance
+            </Link>
           </li>
           <li>
             <NavLink
