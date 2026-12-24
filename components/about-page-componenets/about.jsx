@@ -223,7 +223,7 @@ const AboutPage = () => {
         </div>
       </section>
 
-      {/* leadership & why us */}
+      {/* teams & why us */}
       <section>
         <div className="container-x grid grid-cols-2 max-lg:grid-cols-1 gap-20 max-lg:gap-14 py-28 max-md:py-20 items-center">
           <motion.div
@@ -234,7 +234,7 @@ const AboutPage = () => {
             className="flex flex-col gap-5"
           >
             <motion.span variants={animationVariants.fadeUp} className="eyebrow">
-              Leadership
+              Our teams
             </motion.span>
             {site.team.map((m, i) => (
               <motion.div

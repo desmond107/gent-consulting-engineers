@@ -45,21 +45,21 @@ export const site = {
   // Example: { quote: "...", name: "Jane Doe", role: "Project Manager", company: "Acme Ltd" }
   testimonials: [],
 
-  // Leadership shown on the home and about pages.
-  // Add `photo: "/team/alvince.jpg"` once real headshots are available.
+  // Teams shown on the home and about pages.
+  // Add `photo: "/team/engineering.jpg"` once a real team photo is available.
   team: [
     {
-      name: "Eng. Alvince O. Korero, PE",
-      role: "Technical Director & CEO",
-      initials: "AK",
-      bio: "Founded GCE in 2015. Over 15 years of structural engineering design, construction and project management experience.",
+      name: "Engineering Team",
+      role: "Civil, structural & construction engineering",
+      initials: "ET",
+      bio: "Over 15 years of structural engineering design, construction and project management experience, from feasibility through to site supervision.",
       photo: "",
     },
     {
-      name: "CPA Angeline N.M. Omondi",
-      role: "MD, Director Finance & Administration",
-      initials: "AO",
-      bio: "Joined GCE in 2016 and leads the firm’s finance and administration.",
+      name: "Architectural Team",
+      role: "Architectural design & BIM",
+      initials: "AT",
+      bio: "Architectural design and Building Information Modeling, coordinated with our engineers at every Level of Development.",
       photo: "",
     },
   ],

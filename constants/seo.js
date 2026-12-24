@@ -25,7 +25,6 @@ const org = {
   telephone: site.phone.replace(/\s/g, ""),
   email: site.email,
   foundingDate: "2015",
-  founder: { "@type": "Person", name: "Alvince O. Korero" },
   address: {
     "@type": "PostalAddress",
     addressLocality: "Nairobi",

@@ -266,10 +266,9 @@ const HomePage = () => {
           className="flex flex-col gap-6 md:pt-10"
         >
           <p className="text-lg text-fg-soft leading-relaxed">
-            GCE was founded by Eng. Alvince O. Korero, PE in 2015 and joined by
-            CPA Angeline N.M. Omondi in 2016. Together, they bring over 15 years
-            of structural engineering design, construction and project
-            management experience.
+            GCE was founded in Nairobi in 2015. Together, our engineering and
+            architectural teams bring over 15 years of structural engineering
+            design, construction and project management experience.
           </p>
           <p className="text-lg text-fg-soft leading-relaxed">
             Gent leads a collaborative environment with a mission to provide
@@ -593,7 +592,7 @@ const HomePage = () => {
 
       <Testimonials />
 
-      {/* leadership & why us section */}
+      {/* teams & why us section */}
       <section className="bg-surface">
         <div className="container-x grid grid-cols-2 max-lg:grid-cols-1 gap-20 max-lg:gap-14 py-28 max-md:py-20 items-center">
           <motion.div
@@ -604,7 +603,7 @@ const HomePage = () => {
             className="flex flex-col gap-5"
           >
             <motion.span variants={animationVariants.fadeUp} className="eyebrow">
-              <FaUsers /> Leadership
+              <FaUsers /> Our teams
             </motion.span>
             {site.team.map((m, i) => (
               <motion.div
