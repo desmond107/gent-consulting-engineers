@@ -42,6 +42,10 @@ const headFor = (path) => {
     `<meta name="twitter:description" content="${escape(m.description)}" />`,
     `<meta name="twitter:image" content="${m.image}" />`,
     `<link rel="canonical" href="${m.canonical}" />`,
+    // Start fetching the home hero's first frame before the JavaScript runs.
+    path === "/"
+      ? `<link rel="preload" as="image" href="/videos/gce1-poster.jpg" fetchpriority="high" />`
+      : "",
     json
       ? `<script type="application/ld+json" id="route-jsonld">${json.replace(
           /</g,

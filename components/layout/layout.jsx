@@ -1,4 +1,4 @@
-import { useEffect, useRef } from "react";
+import { Suspense, useEffect, useRef } from "react";
 import { Outlet, useLocation } from "react-router-dom";
 import NavBar from "../navbar-component/navbar";
 import Footer from "../footer/footer";
@@ -52,7 +52,11 @@ const Layout = ({ navProps = {}, withFooter = true }) => {
       </a>
       <NavBar {...navProps} />
       <main id="main" ref={mainRef} tabIndex={-1} className="outline-none">
-        <Outlet />
+        {/* Pages other than home load on demand; hold the page height while
+            one downloads so the footer doesn't jump up. */}
+        <Suspense fallback={<div className="min-h-screen" />}>
+          <Outlet />
+        </Suspense>
       </main>
       {withFooter ? <Footer /> : ""}
       <p
